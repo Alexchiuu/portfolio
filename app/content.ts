@@ -267,8 +267,8 @@ export const projects: Project[] = [
     stack: ["Python", "ROS 2", "Gazebo"],
     repo: "https://github.com/Alexchiuu/ROS_ackermann_car",
     image: {
-      src: "/projects/ros-car.jpg",
-      alt: "A white humanoid robot, used as an illustrative image for the robotics project",
+      src: "/projects/ros-ackermann-car.png",
+      alt: "Ackermann-steering car model shown in the Gazebo simulator",
     },
     featured: true,
   },
