@@ -102,7 +102,7 @@ export default function AdminPhotographyPage() {
       });
 
       // Reverse geocode for photos with GPS (in background)
-      newPending.forEach(async (photo, _i) => {
+      newPending.forEach(async (photo) => {
         if (photo.latitude && photo.longitude && photo.city === "Locating…") {
           try {
             const res = await fetch(
@@ -242,11 +242,11 @@ export default function AdminPhotographyPage() {
 
   const statusBadge = (status: PendingPhoto["status"]) => {
     switch (status) {
-      case "pending": return <span className="text-xs px-2 py-0.5 rounded-full bg-blue-100 text-blue-700">Ready</span>;
-      case "uploading": return <span className="text-xs px-2 py-0.5 rounded-full bg-yellow-100 text-yellow-700 animate-pulse">Uploading…</span>;
-      case "done": return <span className="text-xs px-2 py-0.5 rounded-full bg-green-100 text-green-700">Done ✓</span>;
-      case "error": return <span className="text-xs px-2 py-0.5 rounded-full bg-red-100 text-red-700">Error</span>;
-      case "duplicate": return <span className="text-xs px-2 py-0.5 rounded-full bg-gray-100 text-gray-500">Already exists</span>;
+      case "pending": return <span className="text-xs px-2 py-0.5 rounded-none bg-black text-white">Ready</span>;
+      case "uploading": return <span className="text-xs px-2 py-0.5 rounded-none bg-neutral-200 text-black animate-pulse">Uploading…</span>;
+      case "done": return <span className="text-xs px-2 py-0.5 rounded-none bg-white text-black border border-black">Done ✓</span>;
+      case "error": return <span className="text-xs px-2 py-0.5 rounded-none bg-white text-black border border-black line-through">Error</span>;
+      case "duplicate": return <span className="text-xs px-2 py-0.5 rounded-none bg-gray-100 text-gray-500">Already exists</span>;
     }
   };
 
@@ -270,19 +270,19 @@ export default function AdminPhotographyPage() {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
               </svg>
             </Link>
-            <h1 className="text-xl font-bold text-gray-900">📷 Photo Manager</h1>
+            <h1 className="text-xl font-bold text-gray-900">Photo Manager</h1>
             <span className="text-sm text-gray-400 bg-gray-100 px-2 py-0.5 rounded">{existing.length} photos</span>
           </div>
           <div className="flex gap-2">
             <button
               onClick={() => setActiveTab("upload")}
-              className={`px-4 py-1.5 rounded-lg text-sm font-medium transition-colors ${activeTab === "upload" ? "bg-blue-600 text-white" : "bg-gray-100 text-gray-600 hover:bg-gray-200"}`}
+              className={`px-4 py-1.5 rounded-none text-sm font-medium transition-colors ${activeTab === "upload" ? "bg-black text-white" : "bg-gray-100 text-gray-600 hover:bg-gray-200"}`}
             >
               Upload
             </button>
             <button
               onClick={() => setActiveTab("manage")}
-              className={`px-4 py-1.5 rounded-lg text-sm font-medium transition-colors ${activeTab === "manage" ? "bg-blue-600 text-white" : "bg-gray-100 text-gray-600 hover:bg-gray-200"}`}
+              className={`px-4 py-1.5 rounded-none text-sm font-medium transition-colors ${activeTab === "manage" ? "bg-black text-white" : "bg-gray-100 text-gray-600 hover:bg-gray-200"}`}
             >
               Manage
             </button>
@@ -300,10 +300,10 @@ export default function AdminPhotographyPage() {
               onDragLeave={() => setIsDragging(false)}
               onDrop={onDrop}
               onClick={() => fileInputRef.current?.click()}
-              className={`relative border-2 border-dashed rounded-2xl p-16 text-center cursor-pointer transition-all duration-200 ${
+              className={`relative border-2 border-dashed rounded-none p-16 text-center cursor-pointer transition-all duration-200 ${
                 isDragging
-                  ? "border-blue-500 bg-blue-50 scale-[1.01]"
-                  : "border-gray-300 bg-white hover:border-blue-400 hover:bg-gray-50"
+                  ? "border-black bg-neutral-100 scale-[1.01]"
+                  : "border-gray-300 bg-white hover:border-black hover:bg-gray-50"
               }`}
             >
               <input
@@ -328,12 +328,12 @@ export default function AdminPhotographyPage() {
 
             {/* Pending Photos */}
             {pending.length > 0 && (
-              <div className="bg-white rounded-2xl border border-gray-200 overflow-hidden">
+              <div className="bg-white rounded-none border border-gray-200 overflow-hidden">
                 <div className="px-6 py-4 border-b border-gray-100 flex items-center justify-between">
                   <div className="flex items-center gap-2">
                     <h2 className="font-semibold text-gray-900">Queue</h2>
                     <span className="text-sm text-gray-400">{pending.length} photos</span>
-                    {doneCount > 0 && <span className="text-xs text-green-600 bg-green-50 px-2 py-0.5 rounded-full">{doneCount} uploaded</span>}
+                    {doneCount > 0 && <span className="text-xs text-black bg-neutral-100 px-2 py-0.5 rounded-none">{doneCount} uploaded</span>}
                   </div>
                   <div className="flex gap-2">
                     <button
@@ -341,14 +341,14 @@ export default function AdminPhotographyPage() {
                         pending.forEach((p) => URL.revokeObjectURL(p.previewUrl));
                         setPending([]);
                       }}
-                      className="text-sm text-gray-500 hover:text-gray-800 px-3 py-1.5 rounded-lg hover:bg-gray-100 transition-colors"
+                      className="text-sm text-gray-500 hover:text-gray-800 px-3 py-1.5 rounded-none hover:bg-gray-100 transition-colors"
                     >
                       Clear all
                     </button>
                     <button
                       onClick={uploadAll}
                       disabled={isUploading || pendingCount === 0}
-                      className="text-sm font-semibold bg-blue-600 text-white px-4 py-1.5 rounded-lg hover:bg-blue-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center gap-2"
+                      className="text-sm font-semibold bg-black text-white px-4 py-1.5 rounded-none hover:bg-neutral-800 transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center gap-2"
                     >
                       {isUploading ? (
                         <>
@@ -382,7 +382,7 @@ export default function AdminPhotographyPage() {
                           {photo.status === "pending" && (
                             <button
                               onClick={() => removePending(photo.filename)}
-                              className="bg-red-500 text-white text-xs px-3 py-1 rounded-full hover:bg-red-600 transition-colors"
+                              className="bg-black text-white text-xs px-3 py-1 rounded-none hover:bg-neutral-700 transition-colors"
                             >
                               Remove
                             </button>
@@ -393,16 +393,16 @@ export default function AdminPhotographyPage() {
                           {statusBadge(photo.status)}
                         </div>
                         {photo.status === "uploading" && (
-                          <div className="absolute inset-0 bg-blue-500/20 flex items-center justify-center">
-                            <svg className="w-8 h-8 animate-spin text-blue-600" fill="none" viewBox="0 0 24 24">
+                          <div className="absolute inset-0 bg-black/20 flex items-center justify-center">
+                            <svg className="w-8 h-8 animate-spin text-black" fill="none" viewBox="0 0 24 24">
                               <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
                               <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8z" />
                             </svg>
                           </div>
                         )}
                         {photo.status === "done" && (
-                          <div className="absolute inset-0 bg-green-500/10 flex items-center justify-center">
-                            <svg className="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <div className="absolute inset-0 bg-white/30 flex items-center justify-center">
+                            <svg className="w-8 h-8 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
                             </svg>
                           </div>
@@ -413,11 +413,11 @@ export default function AdminPhotographyPage() {
                         <p className="text-xs font-medium text-gray-800 truncate">{photo.filename}</p>
                         <div className="flex items-center gap-1 mt-0.5">
                           {photo.city === "Locating…" ? (
-                            <span className="text-xs text-gray-400 animate-pulse">📍 Locating…</span>
+                            <span className="text-xs text-gray-400 animate-pulse">Locating…</span>
                           ) : photo.city === "No GPS Data" ? (
                             <span className="text-xs text-gray-400">No GPS</span>
                           ) : (
-                            <span className="text-xs text-blue-600">📍 {photo.city}</span>
+                            <span className="text-xs text-black">{photo.city}</span>
                           )}
                         </div>
                         {photo.date && (
@@ -434,7 +434,7 @@ export default function AdminPhotographyPage() {
 
             {/* Upload Log */}
             {uploadLog.length > 0 && (
-              <div className="bg-gray-900 text-gray-100 rounded-2xl p-4 font-mono text-sm">
+              <div className="bg-gray-900 text-gray-100 rounded-none p-4 font-mono text-sm">
                 <div className="flex items-center justify-between mb-2">
                   <span className="text-gray-400 text-xs uppercase tracking-wider">Upload log</span>
                   <button onClick={() => setUploadLog([])} className="text-gray-500 hover:text-gray-300 text-xs">Clear</button>
@@ -457,9 +457,8 @@ export default function AdminPhotographyPage() {
             </div>
 
             {sortedCities.map((city) => (
-              <div key={city} className="bg-white rounded-2xl border border-gray-200 overflow-hidden">
+              <div key={city} className="bg-white rounded-none border border-gray-200 overflow-hidden">
                 <div className="px-6 py-3 bg-gray-50 border-b border-gray-100 flex items-center gap-2">
-                  <span className="text-base">📍</span>
                   <h3 className="font-semibold text-gray-800">{city}</h3>
                   <span className="text-sm text-gray-400 ml-1">{grouped[city].length} photo{grouped[city].length !== 1 ? "s" : ""}</span>
                 </div>
@@ -480,13 +479,13 @@ export default function AdminPhotographyPage() {
                               <div className="flex gap-1">
                                 <button
                                   onClick={() => deletePhoto(photo.filename)}
-                                  className="bg-red-500 text-white text-xs px-2 py-0.5 rounded hover:bg-red-600"
+                                  className="bg-black text-white text-xs px-2 py-0.5 rounded hover:bg-neutral-700"
                                 >
                                   Yes
                                 </button>
                                 <button
                                   onClick={() => setDeleteConfirm(null)}
-                                  className="bg-gray-500 text-white text-xs px-2 py-0.5 rounded hover:bg-gray-600"
+                                  className="bg-white text-black text-xs px-2 py-0.5 rounded hover:bg-neutral-200"
                                 >
                                   No
                                 </button>
@@ -495,9 +494,9 @@ export default function AdminPhotographyPage() {
                           ) : (
                             <button
                               onClick={() => setDeleteConfirm(photo.filename)}
-                              className="bg-red-500 text-white text-xs px-2 py-1 rounded-full hover:bg-red-600 transition-colors"
+                              className="bg-black text-white text-xs px-2 py-1 rounded-none hover:bg-neutral-700 transition-colors"
                             >
-                              🗑 Delete
+                              Delete
                             </button>
                           )}
                         </div>

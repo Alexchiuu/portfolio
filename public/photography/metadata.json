@@ -214,14 +214,14 @@
       "filename": "A6402089.JPG",
       "latitude": null,
       "longitude": null,
-      "city": "No GPS Data",
+      "city": "横浜市",
       "date": "2025-08-14T07:54:26.000Z"
     },
     {
       "filename": "A6402096.JPG",
       "latitude": null,
       "longitude": null,
-      "city": "No GPS Data",
+      "city": "横浜市",
       "date": "2025-08-14T07:58:30.000Z"
     },
     {
@@ -634,22 +634,6 @@
         "date": "2025-06-21T05:52:46.000Z"
       }
     ],
-    "No GPS Data": [
-      {
-        "filename": "A6402089.JPG",
-        "latitude": null,
-        "longitude": null,
-        "city": "No GPS Data",
-        "date": "2025-08-14T07:54:26.000Z"
-      },
-      {
-        "filename": "A6402096.JPG",
-        "latitude": null,
-        "longitude": null,
-        "city": "No GPS Data",
-        "date": "2025-08-14T07:58:30.000Z"
-      }
-    ],
     "Boston": [
       {
         "filename": "A6401139.JPG",
@@ -715,93 +699,70 @@
         "date": "2025-06-22T23:38:57.000Z"
       }
     ],
-    "京都市": [
-      {
-        "filename": "A6401813.JPG",
-        "latitude": 35.02397805555555,
-        "longitude": 135.64333444444443,
-        "city": "京都市",
-        "date": "2025-08-13T02:42:19.000Z"
-      },
-      {
-        "filename": "A6401840.JPG",
-        "latitude": 35.016511666666666,
-        "longitude": 135.67036472222222,
-        "city": "京都市",
-        "date": "2025-08-13T03:02:21.000Z"
-      },
-      {
-        "filename": "A6401887.JPG",
-        "latitude": 34.96662277777778,
-        "longitude": 135.77544111111112,
-        "city": "京都市",
-        "date": "2025-08-13T05:31:54.000Z"
-      },
-      {
-        "filename": "A6401916.JPG",
-        "latitude": 34.99482694444445,
-        "longitude": 135.78527805555555,
-        "city": "京都市",
-        "date": "2025-08-13T07:00:41.000Z"
-      },
-      {
-        "filename": "A6401925.JPG",
-        "latitude": 34.99458722222222,
-        "longitude": 135.78550666666666,
-        "city": "京都市",
-        "date": "2025-08-13T07:03:12.000Z"
-      },
-      {
-        "filename": "A6401932.JPG",
-        "latitude": 34.994169166666666,
-        "longitude": 135.78578583333334,
-        "city": "京都市",
-        "date": "2025-08-13T07:05:30.000Z"
-      },
-      {
-        "filename": "A6401942.JPG",
-        "latitude": 34.995087222222224,
-        "longitude": 135.78252361111112,
-        "city": "京都市",
-        "date": "2025-08-13T07:16:32.000Z"
-      },
-      {
-        "filename": "A6401952.JPG",
-        "latitude": 35.003751666666666,
-        "longitude": 135.7773552777778,
-        "city": "京都市",
-        "date": "2025-08-13T08:26:28.000Z"
-      },
-      {
-        "filename": "A6401962.JPG",
-        "latitude": 34.998068333333336,
-        "longitude": 135.7802902777778,
-        "city": "京都市",
-        "date": "2025-08-13T09:15:31.000Z"
-      },
-      {
-        "filename": "A6401964.JPG",
-        "latitude": 34.99812138888889,
-        "longitude": 135.78017611111113,
-        "city": "京都市",
-        "date": "2025-08-13T09:49:01.000Z"
-      },
-      {
-        "filename": "A6401990.JPG",
-        "latitude": 34.9980625,
-        "longitude": 135.780255,
-        "city": "京都市",
-        "date": "2025-08-13T10:12:04.000Z"
-      },
-      {
-        "filename": "A6402027.JPG",
-        "latitude": 35.001490555555556,
-        "longitude": 135.77460694444446,
-        "city": "京都市",
-        "date": "2025-08-13T10:41:05.000Z"
-      }
-    ],
     "大阪市": [
+      {
+        "filename": "A6401366.JPG",
+        "latitude": null,
+        "longitude": null,
+        "city": "大阪市",
+        "date": "2025-08-10T11:43:41.000Z"
+      },
+      {
+        "filename": "A6401401.JPG",
+        "latitude": null,
+        "longitude": null,
+        "city": "大阪市",
+        "date": "2025-08-10T12:53:12.000Z"
+      },
+      {
+        "filename": "A6401421.JPG",
+        "latitude": null,
+        "longitude": null,
+        "city": "大阪市",
+        "date": "2025-08-10T15:42:45.000Z"
+      },
+      {
+        "filename": "A6401468.JPG",
+        "latitude": null,
+        "longitude": null,
+        "city": "大阪市",
+        "date": "2025-08-10T15:52:00.000Z"
+      },
+      {
+        "filename": "A6401480.JPG",
+        "latitude": null,
+        "longitude": null,
+        "city": "大阪市",
+        "date": "2025-08-10T16:13:06.000Z"
+      },
+      {
+        "filename": "A6401502.JPG",
+        "latitude": null,
+        "longitude": null,
+        "city": "大阪市",
+        "date": "2025-08-10T16:29:25.000Z"
+      },
+      {
+        "filename": "A6401609.JPG",
+        "latitude": null,
+        "longitude": null,
+        "city": "大阪市",
+        "date": "2025-08-12T03:45:29.000Z"
+      },
+      {
+        "filename": "A6401720.JPG",
+        "latitude": null,
+        "longitude": null,
+        "city": "大阪市",
+        "date": "2025-08-12T10:55:26.000Z"
+      },
+      {
+        "filename": "A6401856.JPG",
+        "latitude": null,
+        "longitude": null,
+        "city": "大阪市",
+        "date": "2025-08-13T05:19:33.000Z"
+      },
       {
         "filename": "A6401566.JPG",
         "latitude": 34.66888611111111,
@@ -913,72 +874,30 @@
         "longitude": 135.38700777777777,
         "city": "大阪市",
         "date": "2025-08-12T11:59:49.000Z"
-      },
-      {
-        "filename": "A6401366.JPG",
-        "latitude": null,
-        "longitude": null,
-        "city": "大阪市",
-        "date": "2025-08-10T11:43:41.000Z"
-      },
-      {
-        "filename": "A6401401.JPG",
-        "latitude": null,
-        "longitude": null,
-        "city": "大阪市",
-        "date": "2025-08-10T12:53:12.000Z"
-      },
-      {
-        "filename": "A6401421.JPG",
-        "latitude": null,
-        "longitude": null,
-        "city": "大阪市",
-        "date": "2025-08-10T15:42:45.000Z"
-      },
-      {
-        "filename": "A6401468.JPG",
-        "latitude": null,
-        "longitude": null,
-        "city": "大阪市",
-        "date": "2025-08-10T15:52:00.000Z"
-      },
-      {
-        "filename": "A6401480.JPG",
-        "latitude": null,
-        "longitude": null,
-        "city": "大阪市",
-        "date": "2025-08-10T16:13:06.000Z"
-      },
-      {
-        "filename": "A6401502.JPG",
-        "latitude": null,
-        "longitude": null,
-        "city": "大阪市",
-        "date": "2025-08-10T16:29:25.000Z"
-      },
-      {
-        "filename": "A6401609.JPG",
-        "latitude": null,
-        "longitude": null,
-        "city": "大阪市",
-        "date": "2025-08-12T03:45:29.000Z"
-      },
-      {
-        "filename": "A6401720.JPG",
-        "latitude": null,
-        "longitude": null,
-        "city": "大阪市",
-        "date": "2025-08-12T10:55:26.000Z"
-      },
-      {
-        "filename": "A6401856.JPG",
-        "latitude": null,
-        "longitude": null,
-        "city": "大阪市",
-        "date": "2025-08-13T05:19:33.000Z"
       }
     ],
     "横浜市": [
+      {
+        "filename": "A6402089.JPG",
+        "latitude": null,
+        "longitude": null,
+        "city": "横浜市",
+        "date": "2025-08-14T07:54:26.000Z"
+      },
+      {
+        "filename": "A6402096.JPG",
+        "latitude": null,
+        "longitude": null,
+        "city": "横浜市",
+        "date": "2025-08-14T07:58:30.000Z"
+      },
+      {
+        "filename": "A6402136.JPG",
+        "latitude": 35.46652166666667,
+        "longitude": 139.62533583333334,
+        "city": "横浜市",
+        "date": "2025-08-14T11:36:56.000Z"
+      },
       {
         "filename": "A6402068.JPG",
         "latitude": 35.299589166666664,
@@ -1015,6 +934,13 @@
         "date": "2025-08-14T07:27:19.000Z"
       },
       {
+        "filename": "A6402132.JPG",
+        "latitude": 35.339483333333334,
+        "longitude": 139.48762083333332,
+        "city": "横浜市",
+        "date": "2025-08-14T09:10:32.000Z"
+      },
+      {
         "filename": "A6402094.JPG",
         "latitude": 35.305052499999995,
         "longitude": 139.51050805555556,
@@ -1048,20 +974,92 @@
         "longitude": 139.5021277777778,
         "city": "横浜市",
         "date": "2025-08-14T08:24:24.000Z"
+      }
+    ],
+    "京都市": [
+      {
+        "filename": "A6401813.JPG",
+        "latitude": 35.02397805555555,
+        "longitude": 135.64333444444443,
+        "city": "京都市",
+        "date": "2025-08-13T02:42:19.000Z"
       },
       {
-        "filename": "A6402132.JPG",
-        "latitude": 35.339483333333334,
-        "longitude": 139.48762083333332,
-        "city": "横浜市",
-        "date": "2025-08-14T09:10:32.000Z"
+        "filename": "A6401840.JPG",
+        "latitude": 35.016511666666666,
+        "longitude": 135.67036472222222,
+        "city": "京都市",
+        "date": "2025-08-13T03:02:21.000Z"
       },
       {
-        "filename": "A6402136.JPG",
-        "latitude": 35.46652166666667,
-        "longitude": 139.62533583333334,
-        "city": "横浜市",
-        "date": "2025-08-14T11:36:56.000Z"
+        "filename": "A6401887.JPG",
+        "latitude": 34.96662277777778,
+        "longitude": 135.77544111111112,
+        "city": "京都市",
+        "date": "2025-08-13T05:31:54.000Z"
+      },
+      {
+        "filename": "A6401916.JPG",
+        "latitude": 34.99482694444445,
+        "longitude": 135.78527805555555,
+        "city": "京都市",
+        "date": "2025-08-13T07:00:41.000Z"
+      },
+      {
+        "filename": "A6401925.JPG",
+        "latitude": 34.99458722222222,
+        "longitude": 135.78550666666666,
+        "city": "京都市",
+        "date": "2025-08-13T07:03:12.000Z"
+      },
+      {
+        "filename": "A6401932.JPG",
+        "latitude": 34.994169166666666,
+        "longitude": 135.78578583333334,
+        "city": "京都市",
+        "date": "2025-08-13T07:05:30.000Z"
+      },
+      {
+        "filename": "A6401942.JPG",
+        "latitude": 34.995087222222224,
+        "longitude": 135.78252361111112,
+        "city": "京都市",
+        "date": "2025-08-13T07:16:32.000Z"
+      },
+      {
+        "filename": "A6401952.JPG",
+        "latitude": 35.003751666666666,
+        "longitude": 135.7773552777778,
+        "city": "京都市",
+        "date": "2025-08-13T08:26:28.000Z"
+      },
+      {
+        "filename": "A6401962.JPG",
+        "latitude": 34.998068333333336,
+        "longitude": 135.7802902777778,
+        "city": "京都市",
+        "date": "2025-08-13T09:15:31.000Z"
+      },
+      {
+        "filename": "A6401964.JPG",
+        "latitude": 34.99812138888889,
+        "longitude": 135.78017611111113,
+        "city": "京都市",
+        "date": "2025-08-13T09:49:01.000Z"
+      },
+      {
+        "filename": "A6401990.JPG",
+        "latitude": 34.9980625,
+        "longitude": 135.780255,
+        "city": "京都市",
+        "date": "2025-08-13T10:12:04.000Z"
+      },
+      {
+        "filename": "A6402027.JPG",
+        "latitude": 35.001490555555556,
+        "longitude": 135.77460694444446,
+        "city": "京都市",
+        "date": "2025-08-13T10:41:05.000Z"
       }
     ],
     "渋谷区": [
@@ -1112,7 +1110,6 @@
   "totalPhotos": 78,
   "cities": [
     "Boston",
-    "No GPS Data",
     "California",
     "京都市",
     "大阪市",

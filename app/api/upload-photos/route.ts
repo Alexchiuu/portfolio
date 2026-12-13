@@ -93,8 +93,8 @@ export async function POST(req: NextRequest) {
       const dateStr = formData.get(`date_${filename}`);
       const clientCity = formData.get(`city_${filename}`) as string | null;
 
-      let latitude: number | null = lat ? parseFloat(lat as string) : null;
-      let longitude: number | null = lon ? parseFloat(lon as string) : null;
+      const latitude: number | null = lat ? parseFloat(lat as string) : null;
+      const longitude: number | null = lon ? parseFloat(lon as string) : null;
       let city = clientCity || "No GPS Data";
       const date: string | null = dateStr ? (dateStr as string) : null;
 
